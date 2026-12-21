@@ -2,7 +2,7 @@
 
 How can a retail company use shopping data to improve engagement, marketing and product strategy? This project analyses 3,900 purchases using Python, PostgreSQL and Power BI.
 
-![Power BI dashboard](images/dashboard.png)
+
 
 ## Workflow
 1. **Python (pandas):** filled 37 missing review ratings with the category median, renamed columns, created `age_group` and `purchase_frequency_days`, dropped the duplicate `promo_code_used` column.
