@@ -1,7 +1,7 @@
 # Customer Shopping Behavior Analysis
 
 How can a retail company use shopping data to improve engagement, marketing and product strategy? This project analyses 3,900 purchases using Python, PostgreSQL and Power BI.
-
+![Customer Behavior Dashboard](images/dashboard.png)
 
 
 ## Workflow
@@ -28,4 +28,4 @@ How can a retail company use shopping data to improve engagement, marketing and 
 1. `pip install -r requirements.txt`
 2. Create a PostgreSQL database named `customer_behavior`.
 3. Run the notebook from the `notebooks/` folder.
-4. Run `sql/customer_behavior_sql_queries.sql`.
+4. Run `sql/customer_behaviour_analysis.sql`.
